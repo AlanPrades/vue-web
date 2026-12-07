@@ -4,10 +4,8 @@
     import LogoSimpsons from '@/components/ui/LogoSimpsons.vue';
     import { useFavoritosStore } from '@/stores/useFavoritos';
     import { Heart } from '@lucide/vue'
-import { storeToRefs } from 'pinia';
-    
+ 
     const favoritosStore = useFavoritosStore()
-    const { totalFavoritos } = storeToRefs(favoritosStore)
 
 </script>
 

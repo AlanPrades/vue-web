@@ -5,7 +5,6 @@ import {
   Dialog,
   DialogContent,
   DialogDescription,
-  DialogFooter,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
@@ -58,6 +57,10 @@ const cumKeyPressumEnter = (eventus: KeyboardEvent) => {
     </p>
 
     <div class="z-10">
+      <Button variant="domus" class="mr-2">
+        <RouterLink to="/canvas">Canvas</RouterLink>
+      </Button>
+
       <Dialog
         :open="dialogApertaEst"
         @update:open="dialogApertaEst = $event"

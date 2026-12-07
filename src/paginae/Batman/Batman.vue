@@ -401,7 +401,7 @@ const mittereSubmit = async () => {
   order: 3;
 }
  
-.notitia{
+.notitetia{
   width: 90%;
   display: flex;
   flex-direction: column;
